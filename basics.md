@@ -1,16 +1,11 @@
 # open-contributions
 **HERE,I want to share some basic things i have learned from DEVINCEPT modules**
   
-***
-
-***
 ## markdown
 **It may creates documents with an explicit structure**
 
 _why markdown?_ 
 * Easy The syntax is very simple.
-
-***
 
 * Fast: It speeds up the workflows.
 
